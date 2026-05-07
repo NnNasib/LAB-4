@@ -1,0 +1,33 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.body {
+    margin-top: 5px;
+}
+
+.container-main {
+    display: flex;
+    justify-content: center;
+}
+
+
+
+.container {
+    background-color: red;
+    width: 500px;
+    height: 500px;
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    padding: 10px 10px;
+}
+
+#card{
+    background-color: blue;
+    width: 80px;
+    height: 80px;
+    margin-right: 10px;
+}
